@@ -1,0 +1,128 @@
+
+/* Main application */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navigation bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 8%;
+}
+
+/* Logo */
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #5145cd;
+}
+
+/* Navigation button */
+.nav-button {
+  background: transparent;
+  border: 1px solid #5145cd;
+  color: #5145cd;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.nav-button:hover {
+  background: #5145cd;
+  color: white;
+}
+
+/* Main hero section */
+.hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* Small heading above the main heading */
+.tagline {
+  color: #5145cd;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Main heading */
+.hero h1 {
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+/* Purple heading text */
+.hero h1 span {
+  color: #5145cd;
+}
+
+/* Description */
+.description {
+  max-width: 550px;
+  color: #6b7280;
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+/* Upload button */
+.upload-button {
+  background: #5145cd;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 15px 26px;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.upload-button:hover {
+  background: #3f35ae;
+  transform: translateY(-2px);
+}
+
+/* Small note below button */
+.note {
+  color: #8b8fa1;
+  font-size: 13px;
+  margin-top: 18px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #8b8fa1;
+  font-size: 13px;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 600px) {
+  .navbar {
+    padding: 20px 5%;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .hero {
+    padding: 40px 18px;
+  }
+
+  .description {
+    font-size: 15px;
+  }
+}

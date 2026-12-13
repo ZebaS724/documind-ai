@@ -1,0 +1,20 @@
+
+/* Reset default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* General page styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fc;
+  color: #20243a;
+}
+
+/* Make buttons use the same font */
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
