@@ -6,7 +6,7 @@
   flex-direction: column;
 }
 
-/* Navigation bar */
+/* Navigation */
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -14,29 +14,18 @@
   padding: 24px 8%;
 }
 
-/* Logo */
 .logo {
   font-size: 26px;
   font-weight: bold;
   color: #5145cd;
 }
 
-/* Navigation button */
-.nav-button {
-  background: transparent;
-  border: 1px solid #5145cd;
-  color: #5145cd;
-  padding: 10px 20px;
-  border-radius: 8px;
+.nav-text {
+  color: #777b90;
   font-size: 14px;
 }
 
-.nav-button:hover {
-  background: #5145cd;
-  color: white;
-}
-
-/* Main hero section */
+/* Main content */
 .hero {
   flex: 1;
   display: flex;
@@ -44,10 +33,9 @@
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 60px 20px;
+  padding: 50px 20px;
 }
 
-/* Small heading above the main heading */
 .tagline {
   color: #5145cd;
   font-size: 12px;
@@ -56,35 +44,73 @@
   margin-bottom: 20px;
 }
 
-/* Main heading */
 .hero h1 {
-  font-size: clamp(36px, 5vw, 64px);
+  font-size: clamp(36px, 5vw, 60px);
   line-height: 1.15;
   margin-bottom: 20px;
 }
 
-/* Purple heading text */
 .hero h1 span {
   color: #5145cd;
 }
 
-/* Description */
 .description {
-  max-width: 550px;
+  max-width: 500px;
   color: #6b7280;
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.7;
-  margin-bottom: 30px;
+  margin-bottom: 35px;
+}
+
+/* Upload card */
+.upload-card {
+  width: 100%;
+  max-width: 520px;
+  padding: 35px;
+  background: white;
+  border: 1px solid #e6e5f2;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(30, 30, 60, 0.06);
+}
+
+.upload-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  background: #efedff;
+  color: #5145cd;
+  border-radius: 50%;
+  font-size: 30px;
+}
+
+.upload-card h2 {
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.upload-description {
+  color: #777b90;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Hide the original file input */
+#pdf-upload {
+  display: none;
 }
 
 /* Upload button */
 .upload-button {
+  display: inline-block;
   background: #5145cd;
   color: white;
-  border: none;
   border-radius: 9px;
-  padding: 15px 26px;
-  font-size: 15px;
+  padding: 14px 25px;
+  font-size: 14px;
+  cursor: pointer;
   transition: 0.2s;
 }
 
@@ -93,14 +119,66 @@
   transform: translateY(-2px);
 }
 
-/* Small note below button */
-.note {
-  color: #8b8fa1;
+.file-note {
+  color: #999cad;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+/* Selected file information */
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 25px;
+  padding: 15px;
+  background: #f7f6ff;
+  border: 1px solid #e5e2ff;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.file-icon {
+  background: #5145cd;
+  color: white;
+  padding: 10px 7px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.file-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.file-name {
   font-size: 13px;
-  margin-top: 18px;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.file-size {
+  font-size: 12px;
+  color: #777b90;
+  margin-top: 5px;
+}
+
+.remove-button {
+  background: transparent;
+  border: none;
+  color: #d04444;
+  font-size: 12px;
+  cursor: pointer;
 }
 
 /* Footer */
+.note {
+  color: #999cad;
+  font-size: 13px;
+  margin-top: 25px;
+}
+
 .footer {
   text-align: center;
   padding: 20px;
@@ -108,21 +186,22 @@
   font-size: 13px;
 }
 
-/* Responsive design for smaller screens */
+/* Mobile responsiveness */
 @media (max-width: 600px) {
   .navbar {
     padding: 20px 5%;
   }
 
-  .logo {
-    font-size: 22px;
-  }
-
   .hero {
-    padding: 40px 18px;
+    padding: 35px 15px;
   }
 
-  .description {
-    font-size: 15px;
+  .upload-card {
+    padding: 25px 18px;
+  }
+
+  .nav-text {
+    font-size: 11px;
   }
 }
+
