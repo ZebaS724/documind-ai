@@ -205,3 +205,82 @@
   }
 }
 
+/* API communication card */
+.api-card {
+  width: 100%;
+  max-width: 520px;
+  margin-top: 30px;
+  padding: 30px;
+  background: white;
+  border: 1px solid #e6e5f2;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(30, 30, 60, 0.04);
+}
+
+.api-card h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.api-card > p {
+  color: #777b90;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* API button */
+.api-button {
+  background: #5145cd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  margin-top: 18px;
+  cursor: pointer;
+}
+
+.api-button:hover {
+  background: #3f35ae;
+}
+
+.api-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Loading message */
+.loading-message {
+  margin-top: 18px;
+  color: #5145cd !important;
+}
+
+/* Error message */
+.error-message {
+  margin-top: 18px;
+  color: #d04444 !important;
+}
+
+/* Successful API result */
+.api-result {
+  margin-top: 22px;
+  padding: 18px;
+  background: #f7f6ff;
+  border: 1px solid #e5e2ff;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.api-result h3 {
+  color: #5145cd;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.api-result p {
+  color: #55596d;
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  margin-top: 8px;
+}
+
